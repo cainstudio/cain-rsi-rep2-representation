@@ -1,0 +1,29 @@
+{
+ "cases": [
+  {
+   "name": "row sealed count +1",
+   "exit": 1,
+   "tail": "RESULT: FAIL"
+  },
+  {
+   "name": "verdict flipped",
+   "exit": 1,
+   "tail": "RESULT: FAIL"
+  },
+  {
+   "name": "salt changed",
+   "exit": 1,
+   "tail": "RESULT: FAIL"
+  },
+  {
+   "name": "manifest hash changed",
+   "exit": 1,
+   "tail": "RESULT: FAIL"
+  },
+  {
+   "name": "H1 decision flipped",
+   "exit": 1,
+   "tail": "RESULT: FAIL"
+  }
+ ]
+}

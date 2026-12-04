@@ -1,0 +1,93 @@
+{
+ "schema": "cain42.rsi_rep2.prereg.v1",
+ "study": "RSI-REP-2",
+ "title": "Representation at matched library size, with primitives retained and a terminating pool",
+ "frozen_at": "2026-12-04T13:38:27.753960Z",
+ "salt_commitment": "159a40cc429711e615cadb3ac029314ae5257c6938a5d00d2af03368b5414070",
+ "corrects": {
+  "study": "RSI-REP-1",
+  "defects": {
+   "D1": "PAIR_RANDOM could not terminate at cap 48 (36 distinct pairs); no run existed.",
+   "D2": "solve() excluded the 6 primitives, so chunk arms and ORACLE could not reach depth-4; no run existed."
+  },
+  "note": "RSI-REP-1's frozen prereg is preserved unchanged at artifacts/rsi_rep/. It was never run."
+ },
+ "design": {
+  "substrate": "6 permutations on 16 points; depth-4 sealed targets; base library always contains the 6 primitives",
+  "caps": [
+   12,
+   24,
+   36
+  ],
+  "seeds": 40,
+  "sealed_n": 32,
+  "heldout_n": 16,
+  "arms": [
+   "PRIM_FLOOR",
+   "PAIR_RANDOM",
+   "PAIR_DEV",
+   "PAIR_HELDOUT",
+   "CHUNK_RANDOM",
+   "CHUNK_DEV",
+   "CHUNK_HELDOUT",
+   "MIXED_HELDOUT",
+   "ORACLE"
+  ],
+  "matched_items": "caps include the 6 primitives; every non-floor arm holds exactly cap items",
+  "rows": 1080,
+  "sealed_evaluations": 34560
+ },
+ "hypotheses": {
+  "H1_chunk_heldout_gt_pair_heldout": {
+   "cap": 24,
+   "sesoi_tasks": 1.0
+  },
+  "H2_pair_heldout_gt_pair_dev": {
+   "cap": 24,
+   "sesoi_tasks": 1.0
+  },
+  "H3_pair_heldout_gt_pair_random": {
+   "cap": 24,
+   "sesoi_tasks": 1.0
+  },
+  "H4_chunk_heldout_gt_chunk_dev": {
+   "cap": 24,
+   "sesoi_tasks": 1.0
+  },
+  "H5_mixed_non_inferior": {
+   "cap": 24,
+   "sesoi_tasks": 0.5
+  },
+  "H6_oracle_bound": {
+   "cap": "all"
+  },
+  "H7_representation_gt_selection": {
+   "cap": 24,
+   "sesoi_tasks": 1.0
+  }
+ },
+ "falsifiers": {
+  "H1": "CHUNK_HELDOUT <= PAIR_HELDOUT",
+  "H2": "PAIR_HELDOUT <= PAIR_DEV",
+  "H3": "PAIR_HELDOUT <= PAIR_RANDOM",
+  "H4": "CHUNK_HELDOUT <= CHUNK_DEV",
+  "H5": "MIXED_HELDOUT < max(PAIR_HELDOUT, CHUNK_HELDOUT) - 0.5",
+  "H6": "ORACLE < any arm in any cap",
+  "H7": "(CHUNK_HELDOUT - PAIR_HELDOUT) <= (PAIR_HELDOUT - PAIR_DEV)"
+ },
+ "decision_rule": "paired sign test, one-sided p < 0.05, mean difference >= sesoi_tasks",
+ "power": {
+  "paired_unit": "one seed (one matched library build)",
+  "n_pairs": 40,
+  "sesoi_tasks": 1.0,
+  "note": "MDE at 80% power is reported in ANALYSIS.json; no MDE, no seal (RSD-1 gate)."
+ },
+ "prediction": "a depth-3 chunk representation closes more of the oracle gap than a depth-2 pair representation once the primitives are retained; held-out selection replicates RSI-SEL-1.",
+ "honesty": [
+  "constructed permutation substrate",
+  "deterministic",
+  "same team wrote engine and verifier",
+  "0 external attestations",
+  "dimension is reachability of depth-4 targets, not general intelligence"
+ ]
+}

@@ -1,0 +1,173 @@
+{
+ "status": {
+  "schema": "cain42.proofloop.live.status.v1",
+  "now": "2026-12-04T13:56:10Z",
+  "today": {
+   "runs": 14,
+   "confirmed": 13,
+   "visitor_runs": 0,
+   "fixes": 0,
+   "fixes_holding": 0,
+   "ai_fixes": 0,
+   "ai_fixes_holding": 0,
+   "ai_fixes_unproven": 0,
+   "reference_fixes": 0,
+   "reference_fixes_holding": 0
+  },
+  "all_time": {
+   "runs": 416,
+   "confirmed": 366,
+   "visitor_runs": 0,
+   "sample_runs": 416,
+   "fixes": 13,
+   "fixes_holding": 6,
+   "fixes_failing": 3,
+   "fixes_unproven": 4,
+   "ai_fixes": 12,
+   "ai_fixes_holding": 5,
+   "ai_fixes_unproven": 4,
+   "reference_fixes": 1,
+   "reference_fixes_holding": 1,
+   "languages": [
+    "c",
+    "cpp",
+    "go",
+    "java",
+    "javascript",
+    "python",
+    "rust",
+    "typescript"
+   ],
+   "language_count": 8,
+   "last_run": {
+    "run_id": "pl-live-af7ac09b67d31c61",
+    "at": "2026-12-04T13:05:06Z",
+    "verdict": "EXPLOIT_CONFIRMED",
+    "language": "c",
+    "origin": "sample"
+   }
+  },
+  "records_total": 429,
+  "waiting": 0,
+  "load": [
+   77.52,
+   75.08,
+   57.6
+  ],
+  "load_limit": 40.0,
+  "visitor_code_enabled": true,
+  "self_test": {
+   "schedule": "hourly at minute 5",
+   "origin": "sample",
+   "note": "our own curated samples; customer runs are marked visitor"
+  },
+  "ai": {
+   "model": "claude-opus-5-5",
+   "live_flag": true,
+   "last_attempt": null
+  },
+  "limits": {
+   "sample_runs_per_hour": 20,
+   "visitor_runs_per_hour": 4,
+   "ai_fixes_per_hour": 2,
+   "codebase_scans_per_hour": 3,
+   "evolve_runs_per_hour": 1,
+   "codebase_max_files": 400,
+   "codebase_max_bytes": 3145728,
+   "daily_runs": 400,
+   "daily_ai_fixes": 25,
+   "max_code_bytes": 20000,
+   "sandbox": "systemd scope MemoryMax=2G TasksMax=128 CPUQuota=200% RuntimeMaxSec=170; witnesses in bwrap, no network, read-only filesystem"
+  },
+  "key_fingerprint": "SHA256:2232b4add9b35d4016e5be270df4ed56e0dc9b39a0530ac69891073253aae90d"
+ },
+ "feed": {
+  "runs": [
+   {
+    "run_id": "pl-live-af7ac09b67d31c61",
+    "at": "2026-12-04T13:05:06Z",
+    "kind": "attack",
+    "origin": "sample",
+    "sample_id": "c-overflow",
+    "language": "c",
+    "verdict": "EXPLOIT_CONFIRMED",
+    "confirmed": 1,
+    "attacked": 1,
+    "findings": 1,
+    "checks": [
+     "buffer_overflow"
+    ],
+    "record_hash": "bd2dd8bf75d3525fb29a66903910af783fd2c0751185650c64c1e9f83a6c61c1",
+    "sequence": 428
+   },
+   {
+    "run_id": "pl-live-31412d9e449ab4f8",
+    "at": "2026-12-04T12:05:07Z",
+    "kind": "attack",
+    "origin": "sample",
+    "sample_id": "rust-cmd",
+    "language": "rust",
+    "verdict": "EXPLOIT_CONFIRMED",
+    "confirmed": 1,
+    "attacked": 1,
+    "findings": 1,
+    "checks": [
+     "command_injection"
+    ],
+    "record_hash": "cf75c3b0b0f62468a40e76abf41fa3e4ec66019026d49de9667e3631e50ea430",
+    "sequence": 427
+   },
+   {
+    "run_id": "pl-live-cf1d5929892cd12a",
+    "at": "2026-12-04T11:05:09Z",
+    "kind": "attack",
+    "origin": "sample",
+    "sample_id": "java-sql",
+    "language": "java",
+    "verdict": "EXPLOIT_CONFIRMED",
+    "confirmed": 1,
+    "attacked": 1,
+    "findings": 1,
+    "checks": [
+     "sql_injection"
+    ],
+    "record_hash": "301e687ed9bbdc885c71f4605d9d7e0666f4138e2492ce21d0144f735a447a7a",
+    "sequence": 426
+   },
+   {
+    "run_id": "pl-live-46a6c086efc55656",
+    "at": "2026-12-04T10:05:45Z",
+    "kind": "attack",
+    "origin": "sample",
+    "sample_id": "go-cmd",
+    "language": "go",
+    "verdict": "EXPLOIT_CONFIRMED",
+    "confirmed": 1,
+    "attacked": 1,
+    "findings": 1,
+    "checks": [
+     "command_injection"
+    ],
+    "record_hash": "9197f51873aeb8b97ccfbdce934df4298c1291588be8dbbe8e1c462f3e08f99d",
+    "sequence": 425
+   },
+   {
+    "run_id": "pl-live-f6e8114152ebdbec",
+    "at": "2026-12-04T09:05:04Z",
+    "kind": "attack",
+    "origin": "sample",
+    "sample_id": "ts-ssrf",
+    "language": "typescript",
+    "verdict": "EXPLOIT_CONFIRMED",
+    "confirmed": 1,
+    "attacked": 1,
+    "findings": 1,
+    "checks": [
+     "ssrf"
+    ],
+    "record_hash": "cf8b772f0dc44d2918e6ee1ae705ac987df5f51d8416eb7e5a62ac17abc191d6",
+    "sequence": 424
+   }
+  ]
+ }
+}

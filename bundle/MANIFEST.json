@@ -1,0 +1,19 @@
+{
+ "schema": "cain42.evidence.manifest.v1",
+ "bundle": "rsi-rep2-representation-2026-12-04",
+ "study": "RSI-REP-2",
+ "files": {
+  "ANALYSIS.json": "792e8f7dfe72c1533022948d3b87c6dbb82a82e4916a619f4000fe9c061405b9",
+  "PREREGISTRATION.json": "9bb316b4b7a889c6a80626d97bbed4551aee9c16ee6e9758fcc51c325553bdfb",
+  "README.md": "50fe25ef28a624098f009675dae9834d121aaf3da68dcd2c3b5f57e1b91b85f4",
+  "ROWS.jsonl": "658ad05472b4ef0a4c17edd6f8fbed8868f4fd89d6b2ab0ef61070bd6083fad4",
+  "RSI_REP2_FALSEWORK.json": "e72dde9834ab0a80f770ea5c7a0dd1383b25903b7faa3b1b476b504525a1911f",
+  "RSI_REP2_KEYSTONE_PROOF.json": "a6a9ad016fe0f93f89c193fd0bc19b4feccc9ae42c56912943a5994e9aed1b1b",
+  "RSI_REP2_PROOFLOOP_STATUS.json": "c6fe0188bf4f35ad16051aea9e362e6b4e0faeb21cfa3b08a98e0ed4b1c36944",
+  "RSI_REP2_TAMPER.json": "824d4bf1d217a1c0c55e4a620f27bf06e8a20f3c49a11b4aefc82963e43e9166",
+  "RSI_REP2_TRINITY.json": "adcbfd0fa567df9f4d737c47b43491bcc3b4f77459b3f556b9b9e178aa6b402b",
+  "SALTS.json": "f634a04ef7d24ec3ac8c3ec4d1c9b7404f45a27b9ac1572f78ace3f86e7cccc3",
+  "SUMMARY.json": "8a716c1c50bf4baa4ece47e4556e498627108b192697049606241b5629019109",
+  "verify_rsi_rep2_offline.py": "3a3feaceca583bc1034cab1bd87153d1d136a73be449fc1a3a91c5b9c9ffbb8d"
+ }
+}

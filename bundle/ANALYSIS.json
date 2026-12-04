@@ -1,0 +1,255 @@
+{
+ "schema": "cain42.rsi_rep2.analysis.v1",
+ "study": "RSI-REP-2",
+ "generated_at": "2026-12-04T13:41:26.521812Z",
+ "cells": {
+  "12|PRIM_FLOOR": {
+   "mean": 0,
+   "n": 40
+  },
+  "12|PAIR_RANDOM": {
+   "mean": 0.9,
+   "n": 40
+  },
+  "12|PAIR_DEV": {
+   "mean": 0.85,
+   "n": 40
+  },
+  "12|PAIR_HELDOUT": {
+   "mean": 0.875,
+   "n": 40
+  },
+  "12|CHUNK_RANDOM": {
+   "mean": 1.575,
+   "n": 40
+  },
+  "12|CHUNK_DEV": {
+   "mean": 1.525,
+   "n": 40
+  },
+  "12|CHUNK_HELDOUT": {
+   "mean": 1.7,
+   "n": 40
+  },
+  "12|MIXED_HELDOUT": {
+   "mean": 1.6,
+   "n": 40
+  },
+  "12|ORACLE": {
+   "mean": 11.3,
+   "n": 40
+  },
+  "24|PRIM_FLOOR": {
+   "mean": 0,
+   "n": 40
+  },
+  "24|PAIR_RANDOM": {
+   "mean": 7.8,
+   "n": 40
+  },
+  "24|PAIR_DEV": {
+   "mean": 7.825,
+   "n": 40
+  },
+  "24|PAIR_HELDOUT": {
+   "mean": 8.225,
+   "n": 40
+  },
+  "24|CHUNK_RANDOM": {
+   "mean": 5.25,
+   "n": 40
+  },
+  "24|CHUNK_DEV": {
+   "mean": 5.55,
+   "n": 40
+  },
+  "24|CHUNK_HELDOUT": {
+   "mean": 5.3,
+   "n": 40
+  },
+  "24|MIXED_HELDOUT": {
+   "mean": 5.2,
+   "n": 40
+  },
+  "24|ORACLE": {
+   "mean": 20.4,
+   "n": 40
+  },
+  "36|PRIM_FLOOR": {
+   "mean": 0,
+   "n": 40
+  },
+  "36|PAIR_RANDOM": {
+   "mean": 22.1,
+   "n": 40
+  },
+  "36|PAIR_DEV": {
+   "mean": 22.15,
+   "n": 40
+  },
+  "36|PAIR_HELDOUT": {
+   "mean": 22.375,
+   "n": 40
+  },
+  "36|CHUNK_RANDOM": {
+   "mean": 8.625,
+   "n": 40
+  },
+  "36|CHUNK_DEV": {
+   "mean": 8.3,
+   "n": 40
+  },
+  "36|CHUNK_HELDOUT": {
+   "mean": 8.175,
+   "n": 40
+  },
+  "36|MIXED_HELDOUT": {
+   "mean": 7.925,
+   "n": 40
+  },
+  "36|ORACLE": {
+   "mean": 26.05,
+   "n": 40
+  }
+ },
+ "hypotheses": {
+  "H1_chunk_heldout_gt_pair_heldout": {
+   "mean_diff": -2.925,
+   "sd_diff": 2.9035,
+   "wins": 3,
+   "losses": 31,
+   "zeros": 6,
+   "n": 40,
+   "sign_p_one_sided": 0.99999997,
+   "sign_p_opposite_one_sided": 3.8e-07,
+   "sesoi": 1.0,
+   "mde80": 1.1415,
+   "required_n_80": 53,
+   "decision": "NEGATIVE"
+  },
+  "H2_pair_heldout_gt_pair_dev": {
+   "mean_diff": 0.4,
+   "sd_diff": 2.8357,
+   "wins": 18,
+   "losses": 12,
+   "zeros": 10,
+   "n": 40,
+   "sign_p_one_sided": 0.1807973,
+   "sign_p_opposite_one_sided": 0.89975579,
+   "sesoi": 1.0,
+   "mde80": 1.1148,
+   "required_n_80": 50,
+   "decision": "UNDERPOWERED"
+  },
+  "H3_pair_heldout_gt_pair_random": {
+   "mean_diff": 0.425,
+   "sd_diff": 3.4484,
+   "wins": 20,
+   "losses": 15,
+   "zeros": 5,
+   "n": 40,
+   "sign_p_one_sided": 0.24977992,
+   "sign_p_opposite_one_sided": 0.84474767,
+   "sesoi": 1.0,
+   "mde80": 1.3557,
+   "required_n_80": 74,
+   "decision": "UNDERPOWERED"
+  },
+  "H4_chunk_heldout_gt_chunk_dev": {
+   "mean_diff": -0.25,
+   "sd_diff": 2.9417,
+   "wins": 17,
+   "losses": 19,
+   "zeros": 4,
+   "n": 40,
+   "sign_p_one_sided": 0.69114034,
+   "sign_p_opposite_one_sided": 0.4339697,
+   "sesoi": 1.0,
+   "mde80": 1.1565,
+   "required_n_80": 54,
+   "decision": "UNDERPOWERED"
+  },
+  "H6_oracle_bound": {
+   "violations": [],
+   "decision": "CONFIRMED"
+  },
+  "H5_mixed_non_inferior": {
+   "mean_diff": -3.025,
+   "sesoi": -0.5,
+   "decision": "NEGATIVE"
+  },
+  "H7_representation_gt_selection": {
+   "mean_diff": -3.325,
+   "sd_diff": 2.9035,
+   "wins": 3,
+   "losses": 31,
+   "zeros": 6,
+   "n": 40,
+   "sign_p_one_sided": 0.99999997,
+   "sign_p_opposite_one_sided": 3.8e-07,
+   "sesoi": 1.0,
+   "mde80": 1.1415,
+   "required_n_80": 53,
+   "decision": "NOT_SUPPORTED"
+  }
+ },
+ "verdicts": {
+  "H1_chunk_heldout_gt_pair_heldout": "NEGATIVE",
+  "H2_pair_heldout_gt_pair_dev": "UNDERPOWERED",
+  "H3_pair_heldout_gt_pair_random": "UNDERPOWERED",
+  "H4_chunk_heldout_gt_chunk_dev": "UNDERPOWERED",
+  "H6_oracle_bound": "CONFIRMED",
+  "H5_mixed_non_inferior": "NEGATIVE",
+  "H7_representation_gt_selection": "NOT_SUPPORTED"
+ },
+ "verdict": "REPRESENTATION_AT_MATCHED_SIZE_NOT_SUPPORTED",
+ "exploratory": {
+  "cap36_pair_minus_chunk": {
+   "mean_diff": 14.2,
+   "sd_diff": 4.1337,
+   "wins": 40,
+   "losses": 0,
+   "zeros": 0,
+   "n": 40,
+   "sign_p_one_sided": 0.0,
+   "sign_p_opposite_one_sided": 1.0,
+   "sesoi": 1.0,
+   "mde80": 1.6251,
+   "required_n_80": 106,
+   "decision": "CONFIRMED"
+  },
+  "cap12_pair_minus_chunk": {
+   "mean_diff": -0.825,
+   "sd_diff": 1.1742,
+   "wins": 5,
+   "losses": 24,
+   "zeros": 11,
+   "n": 40,
+   "sign_p_one_sided": 0.99994814,
+   "sign_p_opposite_one_sided": 0.00027306,
+   "sesoi": 1.0,
+   "mde80": 0.4616,
+   "required_n_80": 9,
+   "decision": "INFORMATIVE_NULL"
+  },
+  "note": "exploratory; the preregistered primary cap is 24"
+ },
+ "analysis_correction": {
+  "id": "D1",
+  "what": "the sign test decided only the 'greater' direction, mislabelling a significant reversal as UNDERPOWERED",
+  "fix": "both one-sided tails are computed; a reversal is decided by the opposite tail",
+  "effect": "H1/H4/H5/H7 change from UNDERPOWERED to NEGATIVE; no row, threshold or SESOI changed",
+  "pre_seal": true
+ },
+ "finding": "At matched library size, a depth-2 pair representation beats a depth-3 chunk representation (cap 24: PAIR_HELDOUT 8.225 vs CHUNK_HELDOUT 5.3) because two-item composition multiplies breadth: pair+pair spans a far larger product set than chunk+primitive. The oracle gap stays large (cap 24: 20.40 vs 8.22), so the binding constraint is composable capacity, not macro depth.",
+ "counts": {
+  "rows": 1080,
+  "campaigns": 120,
+  "arms": 9,
+  "sealed_evaluations": 34560,
+  "hypotheses_supported": 0,
+  "hypotheses_total": 7
+ },
+ "rsd_gate": "paired sign test, one-sided p<0.05, SESOI declared in PREREGISTRATION.json, MDE80 reported per contrast",
+ "limit": "Constructed permutation substrate; deterministic; the 'ORACLE' is an upper bound only inside the declared pair/chunk grammar; one host; same team wrote engine and verifier; 0 external attestations. Reachability of depth-4 targets is not general intelligence."
+}

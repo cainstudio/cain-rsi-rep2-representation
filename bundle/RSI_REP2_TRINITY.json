@@ -1,0 +1,172 @@
+{
+ "schema": "cain42.rsi.trinity.v1",
+ "study": "RSI-REP-2",
+ "generated_at": "2026-12-04T14:00:15Z",
+ "wall_s": 2.44,
+ "concurrent": true,
+ "members": {
+  "FALSEWORK": {
+   "tool": "FALSEWORK (cainwitness.engine.scan_source)",
+   "ok": true,
+   "grade": "REAL",
+   "total_findings": 20,
+   "by_severity": {
+    "CRITICAL": 0,
+    "HIGH": 0,
+    "MEDIUM": 0,
+    "LOW": 20
+   },
+   "blocking_findings": [],
+   "low_review_notes": 20,
+   "note": "LOW rng_fabrication notes are the declared seeded substrate, not fabrication."
+  },
+  "KEYSTONE": {
+   "tool": "KEYSTONE (keystone.engine.prove)",
+   "ok": true,
+   "target": "cain/rsi_rep2/analyze.py paired()",
+   "defect": "one-sided sign test classified a significant reversal as UNDERPOWERED",
+   "reference_test_isolated": true,
+   "before_failed": true,
+   "after_all_passed": true,
+   "before": [
+    {
+     "file": "test_reference.py",
+     "test": "test_a_significant_gain_is_confirmed",
+     "outcome": "passed"
+    },
+    {
+     "file": "test_reference.py",
+     "test": "test_a_significant_reversal_is_negative",
+     "outcome": "not_passed",
+     "detail": "{'mean_diff': -2, 'sd_diff': 0.0, 'wins': 0, 'losses': 10, 'zeros': 0, 'n': 10, 'sign_p_one_sided': 1.0, 'sesoi': 1.0, 'mde80': 0.0, 'required_n_80': 0, 'decision': 'INFORMATIVE_NULL'}"
+    },
+    {
+     "file": "test_reference.py",
+     "test": "test_a_zero_difference_is_not_a_reversal",
+     "outcome": "passed"
+    }
+   ],
+   "after": [
+    {
+     "file": "test_reference.py",
+     "test": "test_a_significant_gain_is_confirmed",
+     "outcome": "passed"
+    },
+    {
+     "file": "test_reference.py",
+     "test": "test_a_significant_reversal_is_negative",
+     "outcome": "passed"
+    },
+    {
+     "file": "test_reference.py",
+     "test": "test_a_zero_difference_is_not_a_reversal",
+     "outcome": "passed"
+    }
+   ],
+   "signed_ledger_record": false,
+   "note": "keystone.run record needs a FALSEWORK fabrication finding; this code is REAL, so the sandboxed proof is used and the signed-ledger path is honestly not claimed."
+  },
+  "PROOFLOOP": {
+   "tool": "PROOFLOOP (live)",
+   "ok": true,
+   "status_readable": true,
+   "status": {
+    "schema": "cain42.proofloop.live.status.v1",
+    "now": "2026-12-04T14:00:14Z",
+    "today": {
+     "runs": 14,
+     "confirmed": 13,
+     "visitor_runs": 0,
+     "fixes": 0,
+     "fixes_holding": 0,
+     "ai_fixes": 0,
+     "ai_fixes_holding": 0,
+     "ai_fixes_unproven": 0,
+     "reference_fixes": 0,
+     "reference_fixes_holding": 0
+    },
+    "all_time": {
+     "runs": 416,
+     "confirmed": 366,
+     "visitor_runs": 0,
+     "sample_runs": 416,
+     "fixes": 13,
+     "fixes_holding": 6,
+     "fixes_failing": 3,
+     "fixes_unproven": 4,
+     "ai_fixes": 12,
+     "ai_fixes_holding": 5,
+     "ai_fixes_unproven": 4,
+     "reference_fixes": 1,
+     "reference_fixes_holding": 1,
+     "languages": [
+      "c",
+      "cpp",
+      "go",
+      "java",
+      "javascript",
+      "python",
+      "rust",
+      "typescript"
+     ],
+     "language_count": 8,
+     "last_run": {
+      "run_id": "pl-live-af7ac09b67d31c61",
+      "at": "2026-12-04T13:05:06Z",
+      "verdict": "EXPLOIT_CONFIRMED",
+      "language": "c",
+      "origin": "sample"
+     }
+    },
+    "records_total": 429,
+    "waiting": 0,
+    "load": [
+     41.95,
+     51.07,
+     51.4
+    ],
+    "load_limit": 40.0,
+    "visitor_code_enabled": true,
+    "self_test": {
+     "schedule": "hourly at minute 5",
+     "origin": "sample",
+     "note": "our own curated samples; customer runs are marked visitor"
+    },
+    "ai": {
+     "model": "claude-opus-5-5",
+     "live_flag": true,
+     "last_attempt": null
+    },
+    "limits": {
+     "sample_runs_per_hour": 20,
+     "visitor_runs_per_hour": 4,
+     "ai_fixes_per_hour": 2,
+     "codebase_scans_per_hour": 3,
+     "evolve_runs_per_hour": 1,
+     "codebase_max_files": 400,
+     "codebase_max_bytes": 3145728,
+     "daily_runs": 400,
+     "daily_ai_fixes": 25,
+     "max_code_bytes": 20000,
+     "sandbox": "systemd scope MemoryMax=2G TasksMax=128 CPUQuota=200% RuntimeMaxSec=170; witnesses in bwrap, no network, read-only filesystem"
+    },
+    "key_fingerprint": "SHA256:2232b4add9b35d4016e5be270df4ed56e0dc9b39a0530ac69891073253aae90d"
+   },
+   "error": "",
+   "on_demand_round": {
+    "exit": 0,
+    "output_tail": "cpp-fuzz: HTTPError: HTTP Error 503: Service Unavailable confirmed=None\n{\n \"at\": \"2026-12-04T14:00:15Z\",\n \"runs\": [\n  {\n   \"sample_id\": \"cpp-fuzz\",\n   \"error\": \"HTTPError: HTTP Error 503: Service Unavailable\",\n   \"at\": \"2026-12-04T14:00:14Z\"\n  }\n ],\n \"fix\": null,\n \"state\": \"/root/cain-studio-platform/artifacts/proofloop/hourly-state.json\"\n}\n",
+    "ran": true
+   },
+   "note": "A 503 or a non-zero round is reported, not converted into a pass."
+  }
+ },
+ "trinity_gate": "PASS",
+ "honesty": [
+  "the three tools are independent and ran at the same time",
+  "FALSEWORK grades fabrication, not correctness",
+  "KEYSTONE proves one named fix, not the whole study",
+  "PROOFLOOP is a live self-test; a 503 is not a pass",
+  "a green Trinity does not establish AGI or RSI"
+ ]
+}

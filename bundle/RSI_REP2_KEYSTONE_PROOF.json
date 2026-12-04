@@ -1,0 +1,52 @@
+{
+ "tool": "keystone.engine.prove",
+ "target": "cain/rsi_rep2/analyze.py paired()",
+ "defect": "one-sided sign test: a significant reversal was classified UNDERPOWERED",
+ "test_author": "rsi-rep2-audit (independent of the fixer)",
+ "actor": "rsi-rep2-engine",
+ "reference_isolated": true,
+ "before": {
+  "ran": true,
+  "results": [
+   {
+    "file": "test_reference.py",
+    "test": "test_a_significant_gain_is_confirmed",
+    "outcome": "passed"
+   },
+   {
+    "file": "test_reference.py",
+    "test": "test_a_significant_reversal_is_negative",
+    "outcome": "not_passed",
+    "detail": "{'mean_diff': -2, 'sd_diff': 0.0, 'wins': 0, 'losses': 10, 'zeros': 0, 'n': 10, 'sign_p_one_sided': 1.0, 'sesoi': 1.0, 'mde80': 0.0, 'required_n_80': 0, 'decision': 'INFORMATIVE_NULL'}"
+   },
+   {
+    "file": "test_reference.py",
+    "test": "test_a_zero_difference_is_not_a_reversal",
+    "outcome": "passed"
+   }
+  ],
+  "reference_isolated": true
+ },
+ "after": {
+  "ran": true,
+  "results": [
+   {
+    "file": "test_reference.py",
+    "test": "test_a_significant_gain_is_confirmed",
+    "outcome": "passed"
+   },
+   {
+    "file": "test_reference.py",
+    "test": "test_a_significant_reversal_is_negative",
+    "outcome": "passed"
+   },
+   {
+    "file": "test_reference.py",
+    "test": "test_a_zero_difference_is_not_a_reversal",
+    "outcome": "passed"
+   }
+  ],
+  "reference_isolated": true
+ },
+ "note": "record_fix (the signed ledger path) requires a FALSEWORK fabrication finding; FALSEWORK grades the analyzer REAL, so this is a proof run, not a signed ledger record."
+}

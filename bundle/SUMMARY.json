@@ -1,0 +1,126 @@
+{
+ "schema": "cain42.rsi_rep2.summary.v1",
+ "cells": {
+  "12|PRIM_FLOOR": {
+   "mean": 0,
+   "n": 40
+  },
+  "12|PAIR_RANDOM": {
+   "mean": 0.9,
+   "n": 40
+  },
+  "12|PAIR_DEV": {
+   "mean": 0.85,
+   "n": 40
+  },
+  "12|PAIR_HELDOUT": {
+   "mean": 0.875,
+   "n": 40
+  },
+  "12|CHUNK_RANDOM": {
+   "mean": 1.575,
+   "n": 40
+  },
+  "12|CHUNK_DEV": {
+   "mean": 1.525,
+   "n": 40
+  },
+  "12|CHUNK_HELDOUT": {
+   "mean": 1.7,
+   "n": 40
+  },
+  "12|MIXED_HELDOUT": {
+   "mean": 1.6,
+   "n": 40
+  },
+  "12|ORACLE": {
+   "mean": 11.3,
+   "n": 40
+  },
+  "24|PRIM_FLOOR": {
+   "mean": 0,
+   "n": 40
+  },
+  "24|PAIR_RANDOM": {
+   "mean": 7.8,
+   "n": 40
+  },
+  "24|PAIR_DEV": {
+   "mean": 7.825,
+   "n": 40
+  },
+  "24|PAIR_HELDOUT": {
+   "mean": 8.225,
+   "n": 40
+  },
+  "24|CHUNK_RANDOM": {
+   "mean": 5.25,
+   "n": 40
+  },
+  "24|CHUNK_DEV": {
+   "mean": 5.55,
+   "n": 40
+  },
+  "24|CHUNK_HELDOUT": {
+   "mean": 5.3,
+   "n": 40
+  },
+  "24|MIXED_HELDOUT": {
+   "mean": 5.2,
+   "n": 40
+  },
+  "24|ORACLE": {
+   "mean": 20.4,
+   "n": 40
+  },
+  "36|PRIM_FLOOR": {
+   "mean": 0,
+   "n": 40
+  },
+  "36|PAIR_RANDOM": {
+   "mean": 22.1,
+   "n": 40
+  },
+  "36|PAIR_DEV": {
+   "mean": 22.15,
+   "n": 40
+  },
+  "36|PAIR_HELDOUT": {
+   "mean": 22.375,
+   "n": 40
+  },
+  "36|CHUNK_RANDOM": {
+   "mean": 8.625,
+   "n": 40
+  },
+  "36|CHUNK_DEV": {
+   "mean": 8.3,
+   "n": 40
+  },
+  "36|CHUNK_HELDOUT": {
+   "mean": 8.175,
+   "n": 40
+  },
+  "36|MIXED_HELDOUT": {
+   "mean": 7.925,
+   "n": 40
+  },
+  "36|ORACLE": {
+   "mean": 26.05,
+   "n": 40
+  }
+ },
+ "rows": 1080,
+ "seeds": 40,
+ "caps": [
+  12,
+  24,
+  36
+ ],
+ "arms": 9,
+ "sealed_evaluations": 34560,
+ "pair_space": 36,
+ "chunk_space": 216,
+ "all_arms_full": true,
+ "wall_s": 32.93
+}

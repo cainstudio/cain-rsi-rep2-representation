@@ -1,0 +1,15 @@
+{
+ "tool": "cainwitness.engine.scan_source (FALSEWORK)",
+ "grade": "REAL",
+ "total_findings": 20,
+ "by_severity": {
+  "CRITICAL": 0,
+  "HIGH": 0,
+  "MEDIUM": 0,
+  "LOW": 20
+ },
+ "files_analysed": 3,
+ "fabrication_findings": [],
+ "low_review_notes": 20,
+ "note": "All findings are LOW rng_fabrication notes: the seeded generators ARE the declared substrate of this simulation, so they are listed for review, not fabrication. No CRITICAL/HIGH/MEDIUM finding."
+}
